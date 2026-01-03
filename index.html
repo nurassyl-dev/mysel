@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="description" content="Личный сайт Нурсылы: история, биография, проекты (Telegram-боты, n8n, сайты) и путь к digital-бизнесу." />
+  <title>Нурсыл — личная история и проекты</title>
+
+  <!-- CSS отдельно -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Шрифт (можно убрать) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Decorative background (CSS сделает красиво) -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__blob bg__blob--1"></div>
+    <div class="bg__blob bg__blob--2"></div>
+    <div class="bg__grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Главная навигация">
+      <a class="logo" href="#top" aria-label="На главную">
+        <span class="logo__mark">N</span>
+        <span class="logo__text">Нурсыл</span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navList">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <ul class="nav__list" id="navList">
+        <li><a class="nav__link" href="#about">Обо мне</a></li>
+        <li><a class="nav__link" href="#bio">Биография</a></li>
+        <li><a class="nav__link" href="#timeline">Путь</a></li>
+        <li><a class="nav__link" href="#projects">Проекты</a></li>
+        <li><a class="nav__link" href="#skills">Навыки</a></li>
+        <li><a class="nav__link" href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero container" aria-label="Приветственный блок">
+      <div class="hero__content">
+        <div class="hero__top">
+          <p class="badge">Казахстан • 18 лет • студент</p>
+          <div class="hero__mini">
+            <span class="dot"></span>
+            <span class="muted">сайты • Telegram-боты • n8n</span>
+          </div>
+        </div>
+
+        <h1 class="hero__title">
+          Моя история — это путь
+          <span class="accent">от идей к делу</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Я развиваюсь в IT: делаю сайты и Telegram-ботов, автоматизирую заявки через n8n
+          и хочу строить digital-бизнес, который реально помогает людям.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+          <a class="btn btn--ghost" href="#bio">Моя биография</a>
+        </div>
+
+        <div class="hero__stats" role="list" aria-label="Коротко в цифрах">
+          <div class="stat" role="listitem">
+            <span class="stat__value">Фокус</span>
+            <span class="stat__label">практика и результат</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value">Сильное</span>
+            <span class="stat__label">системность, сценарии</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value">Цель</span>
+            <span class="stat__label">клиенты и рост</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__card" aria-label="Карточка-акцент">
+        <div class="hero__card-head">
+          <h2 class="hero__card-title">Сейчас я строю</h2>
+          <p class="hero__card-subtitle">навык → проект → услуга → клиент</p>
+        </div>
+
+        <div class="hero__card-body">
+          <div class="quote">
+            <p class="quote__text">
+              “Если интересно — я не люблю стоять на месте.
+              Мне нужно пробовать, учиться и доводить до результата.”
+            </p>
+            <p class="quote__author muted">— Нурсыл</p>
+          </div>
+
+          <div class="hero__card-tags" aria-label="Теги">
+            <span class="tag">Telegram</span>
+            <span class="tag">n8n</span>
+            <span class="tag">Web</span>
+            <span class="tag">Automation</span>
+            <span class="tag">AI/ML</span>
+          </div>
+
+          <a class="btn btn--soft" href="#timeline">Посмотреть путь ↓</a>
+        </div>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section__head">
+        <h2 class="section__title">Обо мне</h2>
+        <p class="section__desc">
+          Меня зовут Нурсыл. По нашим разговорам я — человек практики: люблю пробовать, собирать систему и
+          делать так, чтобы всё работало в реальности, а не только “в теории”.
+        </p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card card--lift">
+          <h3 class="card__title">Что меня драйвит</h3>
+          <ul class="list">
+            <li>делать полезные вещи, которые решают проблему</li>
+            <li>видеть быстрый прогресс и результат</li>
+            <li>учиться через реальные проекты</li>
+            <li>собирать систему (боты, интеграции, автоматизация)</li>
+          </ul>
+        </article>
+
+        <article class="card card--lift">
+          <h3 class="card__title">Чем занимаюсь сейчас</h3>
+          <ul class="list">
+            <li>создаю Telegram-ботов через n8n</li>
+            <li>делаю сайты (лендинги/портфолио/простые сервисы)</li>
+            <li>ищу клиентов: кафе, автосервис, онлайн-магазины и др.</li>
+            <li>прокачиваю дисциплину и “доведение до конца”</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bio / Personal -->
+    <section class="section section--alt" id="bio">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Биография и личная жизнь</h2>
+          <p class="section__desc">
+            Небольшой честный текст — кто я, что для меня важно и куда я иду.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card card--glass">
+            <h3 class="card__title">Мой личный сценарий</h3>
+            <p class="card__text">
+              Меня зовут <b>Нурсыл</b>, я из <b>Казахстана</b>. Я обычный парень, который хочет стать лучше —
+              и в жизни, и в деле. Для меня важны <b>семья</b>, <b>близкие</b>, и чувство, что ты движешься
+              вперёд не один, а рядом с теми, кто тебя поддерживает.
+            </p>
+            <p class="card__text">
+              С детства я привык учиться через практику: если что-то интересно — я не люблю стоять на месте,
+              мне нужно пробовать. Поэтому в моей жизни часто появляются новые цели: сегодня я разбираюсь в
+              технологиях, завтра — делаю проект, послезавтра — думаю, как превратить это в реальную пользу
+              для людей.
+            </p>
+            <p class="card__text">
+              Я ценю простые вещи: уважение, честность, ответственность. Я умею работать, когда есть цель,
+              и мне нравится, когда результат можно увидеть — не “когда-нибудь”, а скоро. Мне важно становиться
+              сильнее — не только физически, но и характером: держать слово, не сдаваться, доводить начатое
+              до конца.
+            </p>
+            <p class="card__text">
+              В будущем я хочу не просто “работать”, а <b>создать свой путь</b>: развить digital-направление,
+              сделать проекты, которыми можно гордиться, и построить жизнь, где будет место и для семьи, и для
+              больших планов. Я даже говорил, что хочу <b>большую и запоминающуюся свадьбу</b>, потому что для
+              меня родные и традиции — это часть того, кто я есть.
+            </p>
+            <p class="card__text">
+              Если коротко: я не идеальный, но я расту. И этот сайт — как дневник моего движения вперёд.
+            </p>
+          </article>
+
+          <aside class="card card--lift">
+            <h3 class="card__title">Мои ценности</h3>
+
+            <div class="pill-list" aria-label="Ценности">
+              <span class="pill">Семья</span>
+              <span class="pill">Уважение</span>
+              <span class="pill">Честность</span>
+              <span class="pill">Ответственность</span>
+              <span class="pill">Дисциплина</span>
+              <span class="pill">Рост</span>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <h3 class="card__title">Куда я иду</h3>
+            <ul class="list">
+              <li>собрать сильное портфолио (боты + сайты)</li>
+              <li>научиться продавать услуги и держать качество</li>
+              <li>сделать стабильный доход на digital-проектах</li>
+              <li>расти как личность и быть примером для себя</li>
+            </ul>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <a class="btn btn--primary" href="#contact">Связаться со мной</a>
+            <p class="muted small">
+              (тут можно будет добавить Telegram/Instagram/GitHub)
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section container" id="timeline">
+      <div class="section__head">
+        <h2 class="section__title">Мой путь</h2>
+        <p class="section__desc">
+          Как менялись мои интересы — от учёбы и идей до проектов, автоматизации и digital-бизнеса.
+        </p>
+      </div>
+
+      <ol class="timeline" aria-label="Лента времени">
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Учёба и первые идеи</h3>
+            <p class="timeline__text">
+              Думал про бизнес (кофейня), личный бренд и обучение. Начал учить Python, интересовался
+              кибербезопасностью и AI/ML.
+            </p>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Cybersecurity</span>
+              <span class="chip">AI/ML</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Проект для презентации</h3>
+            <p class="timeline__text">
+              Идея приложения для автобусов: онлайн-бронирование мест, уведомления, удобный интерфейс,
+              выгода для пассажиров и перевозчиков.
+            </p>
+            <div class="chips">
+              <span class="chip">Transport</span>
+              <span class="chip">UX</span>
+              <span class="chip">Product</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">HTML/CSS и сайты</h3>
+            <p class="timeline__text">
+              Учился HTML/CSS: стили, изображения, типографика. Хотел создать сайт для межгород/чартер автобусов
+              с локациями и временем отправления.
+            </p>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">Web</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Dala Tour</h3>
+            <p class="timeline__text">
+              Туры: Кольсай, Каинды, Чёрный каньон, Шарын, Туркестан, Ысык-Коль, Хоргос. Продумал скидки
+              и сценарий общения (про цену — менеджер свяжется).
+            </p>
+            <div class="chips">
+              <span class="chip">Tour</span>
+              <span class="chip">Sales</span>
+              <span class="chip">Scripts</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Диплом про продюсера</h3>
+            <p class="timeline__text">
+              Дипломная работа: история профессии продюсера, этапы развития и роль в кинематографе.
+            </p>
+            <div class="chips">
+              <span class="chip">Диплом</span>
+              <span class="chip">Продюсер</span>
+              <span class="chip">Кино</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Telegram-боты + n8n</h3>
+            <p class="timeline__text">
+              Цель: бот, который собирает данные и отправляет их в Telegram владельца, Google Docs и Excel/Sheets.
+              Потом сделал “Duolingo-бота” для казахского языка.
+            </p>
+            <div class="chips">
+              <span class="chip">Telegram Bot</span>
+              <span class="chip">n8n</span>
+              <span class="chip">Automation</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline__item">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <div class="timeline__content">
+            <h3 class="timeline__title">Digital-бизнес</h3>
+            <p class="timeline__text">
+              Текущая цель: упаковать навыки в услугу, искать клиентов и делать продукты, которые помогают бизнесу
+              (заявки, продажи, сервис, удобство).
+            </p>
+            <div class="chips">
+              <span class="chip">Портфолио</span>
+              <span class="chip">Клиенты</span>
+              <span class="chip">Рост</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Проекты</h2>
+          <p class="section__desc">
+            То, что я уже придумал/делал — можно показать как портфолио.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card card--project card--lift">
+            <div class="card__icon" aria-hidden="true">🚌</div>
+            <h3 class="card__title">Автобусное приложение</h3>
+            <p class="card__text">
+              Маршруты, расписание, выбор места, бронирование онлайн, уведомления.
+            </p>
+            <ul class="mini">
+              <li>ЦА: пассажиры и перевозчики</li>
+              <li>Функции: места, оплата, поддержка</li>
+            </ul>
+            <a class="link" href="#contact">Сделать MVP →</a>
+          </article>
+
+          <article class="card card--project card--lift">
+            <div class="card__icon" aria-hidden="true">🏔️</div>
+            <h3 class="card__title">Dala Tour</h3>
+            <p class="card__text">
+              Тур-направления, сценарии общения, заявки, скидки и быстрый контакт.
+            </p>
+            <ul class="mini">
+              <li>Кольсай, Каинды, Шарын…</li>
+              <li>Сценарий: менеджер свяжется</li>
+            </ul>
+            <a class="link" href="#contact">Собрать лендинг →</a>
+          </article>
+
+          <article class="card card--project card--lift">
+            <div class="card__icon" aria-hidden="true">🤖</div>
+            <h3 class="card__title">Duolingo-бот (казахский)</h3>
+            <p class="card__text">
+              Уровни, вопросы, прогресс, обучение в формате коротких заданий.
+            </p>
+            <ul class="mini">
+              <li>Проверка уровня</li>
+              <li>Квизы и повторение</li>
+            </ul>
+            <a class="link" href="#contact">Упаковать продукт →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section__head">
+        <h2 class="section__title">Навыки</h2>
+        <p class="section__desc">Я добавлю сюда новые пункты, когда расширю портфолио.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card card--lift">
+          <h3 class="card__title">Технологии</h3>
+          <div class="chips">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Python (учусь)</span>
+            <span class="chip">C++ (учусь)</span>
+            <span class="chip">n8n</span>
+            <span class="chip">Telegram Bot</span>
+            <span class="chip">Google Sheets</span>
+          </div>
+        </article>
+
+        <article class="card card--lift">
+          <h3 class="card__title">Сильные стороны</h3>
+          <ul class="list">
+            <li>быстро делаю прототипы</li>
+            <li>умею продумывать сценарии и логику</li>
+            <li>люблю автоматизацию и порядок</li>
+            <li>ориентир на пользу и результат</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Контакты</h2>
+          <p class="section__desc">
+            Здесь будет форма и твои реальные ссылки. Пока — аккуратная заготовка.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card card--lift">
+            <h3 class="card__title">Написать мне</h3>
+
+            <form class="form" id="contactForm" autocomplete="on">
+              <label class="field">
+                <span class="field__label">Имя</span>
+                <input class="field__input" type="text" name="name" placeholder="Например: Айдос" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Контакт (Telegram/WhatsApp)</span>
+                <input class="field__input" type="text" name="contact" placeholder="@username или +7..." required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Сообщение</span>
+                <textarea class="field__textarea" name="message" rows="5" placeholder="Что нужно сделать?"></textarea>
+              </label>
+
+              <button class="btn btn--primary" type="submit">Отправить</button>
+              <p class="form__hint" id="formHint" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <aside class="card card--lift">
+            <h3 class="card__title">Быстрые ссылки</h3>
+
+            <div class="quick">
+              <a class="quick__item" href="#bio">
+                <span class="quick__icon" aria-hidden="true">🧾</span>
+                <span class="quick__text">Биография</span>
+              </a>
+
+              <a class="quick__item" href="#timeline">
+                <span class="quick__icon" aria-hidden="true">🧭</span>
+                <span class="quick__text">Мой путь</span>
+              </a>
+
+              <a class="quick__item" href="#projects">
+                <span class="quick__icon" aria-hidden="true">🧩</span>
+                <span class="quick__text">Проекты</span>
+              </a>
+
+              <a class="quick__item" href="#skills">
+                <span class="quick__icon" aria-hidden="true">🛠️</span>
+                <span class="quick__text">Навыки</span>
+              </a>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <p class="muted">
+              Когда будешь готов, добавим реальные кнопки:
+              <b>Telegram</b>, <b>Instagram</b>, <b>GitHub</b>.
+            </p>
+
+            <div class="social">
+              <a class="social__btn" href="#" aria-label="Telegram (заглушка)">TG</a>
+              <a class="social__btn" href="#" aria-label="Instagram (заглушка)">IG</a>
+              <a class="social__btn" href="#" aria-label="GitHub (заглушка)">GH</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted">© <span id="year"></span> Нурсыл. Личный сайт-история.</p>
+      <a class="link" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- JS отдельно -->
+  <script src="script.js" defer></script>
+</body>
+</html>
